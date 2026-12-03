@@ -1,0 +1,12 @@
+# Icom ID-52A Plus (VHF/UHF FM + D-STAR handheld)
+brand = "Icom"
+model = "ID-52A Plus"
+# USB-C: CDC serial "ID-52PLUS" (/dev/ttyACM*), CI-V address 0xB4, any baud.
+# CI-V 1A 00 (memory contents) answers NG, so channels go in by SD card CSV import.
+port = "auto"
+civ_address = 0xB4
+max_channels = 1000          # 100 memory groups x up to 100
+name_length = 16
+bands_mhz = [[144, 146], [430, 440]]   # amateur TX; PMR446 not type-approved on this radio
+# PMR446 left out: the radio is not approved for PMR TX.
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "aprs"]

@@ -1,0 +1,130 @@
+group,name,rx_mhz,tx_mhz,tone_tx,tone_rx,mode,notes,source
+favourites,RU726 BNS,439.075,431.475,,,FM,no access tone in database,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 DJovan,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Dimitro,145.6,145,151.4,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Kursum,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Nis,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Paracin,145.6,145,100,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Raska,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Subotic,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 VrnjBan,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Sabac,145.6,145,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Zlatibr,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0 Zrenjan,145.6,145,88.5,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0x BPalan,145.6125,145.0125,67,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0x Leskov,145.6125,145.0125,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R0x Trsten,145.6125,145.0125,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R1 Avala,145.625,145.025,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R1x Ljubov,145.6375,145.0375,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R2 Kopaon,145.65,145.05,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R2x Topola,145.6625,145.0625,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R2x Krupan,145.6625,145.0625,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R2x Progar,145.6625,145.0625,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R2x Uzice,145.6625,145.0625,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R3 Vrsac,145.675,145.075,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R3 Tupizn,145.675,145.075,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R3x Cacak,145.6875,145.0875,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R4 Golija,145.7,145.1,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R4 Krusev,145.7,145.1,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R4 Pirot,145.7,145.1,88.5,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R4 Zrenjan,145.7,145.1,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R4 Ivanjic,145.7,145.1,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R4x Kragu,145.7125,145.1125,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R5 Arilje,145.725,145.125,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R5 FruskaG,145.725,145.125,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R5 Jastreb,145.725,145.125,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R5x Ivanji,145.7375,145.1375,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R5x Zajeca,145.7375,145.1375,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R6 BesnaK,145.75,145.15,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R6 Valjevo,145.75,145.15,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R6x Kralje,145.7625,145.1625,67,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R6x Mozgov,145.7625,145.1625,77,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R6x Sabac,145.7625,145.1625,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R7 Jagodin,145.775,145.175,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R7x Beogra,145.7875,145.1875,123,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R7x Kladov,145.7875,145.1875,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R7x Prokup,145.7875,145.1875,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R7x Negoti,145.7875,145.1875,,,FM,,sigint-srbija MCP (yu1srs)
+vhf-repeaters,R7x Uzice,145.7875,145.1875,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU0 Tupizn,434.6,433,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU0 Homolj,434.6,433,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU0 Pozega,434.6,433,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU1 Prijep,434.625,433.025,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU1x Bor,434.6375,433.0375,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU2x Progr,434.6625,433.0625,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU3 DJovan,434.675,433.075,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU5x Zajec,434.7375,433.1375,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU6 Sombor,434.75,433.15,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU6 Rudnik,434.75,433.15,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU7 Jagodi,434.775,433.175,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU8 Kladov,434.8,433.2,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU8 Leskov,434.8,433.2,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU11 Parac,434.875,433.275,100,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU12 Valje,434.9,433.3,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU13 Ivanj,434.925,433.325,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU15 Ugrin,434.975,433.375,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU680 Aril,438.5,430.9,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU690 Aval,438.625,431.025,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU692 Kopa,438.65,431.05,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU693 Obre,438.6625,431.0625,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU695 Kral,438.6875,431.0875,67,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU696 Subo,438.7,431.1,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU696 Zlat,438.7,431.1,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU700 BesK,438.75,431.15,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU700 Knja,438.75,431.15,77,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU702 Bac,438.775,431.175,88.5,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU704 Cer,438.8,431.2,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU706 Beog,438.825,431.225,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU708 Zren,438.85,431.25,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU710 Valj,438.875,431.275,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU712 NSad,438.9,431.3,88.5,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU714 Ovca,438.925,431.325,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU717 Beog,438.9625,431.3625,91.5,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU720 Trst,439,431.4,67,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU720 FruG,439,431.4,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU730 Nis,439.125,431.525,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU734 Subo,439.175,431.575,123,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU750 Obre,439.375,431.775,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU752 Trst,439.4,431.8,,,FM,,sigint-srbija MCP (yu1srs)
+uhf-repeaters,RU753 Kiki,439.4125,431.8125,123,,FM,,sigint-srbija MCP (yu1srs)
+simplex,145.200,145.2,145.2,,,FM,,IARU R1 band plan
+simplex,145.225,145.225,145.225,,,FM,,IARU R1 band plan
+simplex,145.250,145.25,145.25,,,FM,,IARU R1 band plan
+simplex,145.275,145.275,145.275,,,FM,,IARU R1 band plan
+simplex,145.300,145.3,145.3,,,FM,,IARU R1 band plan
+simplex,145.325,145.325,145.325,,,FM,,IARU R1 band plan
+simplex,145.350,145.35,145.35,,,FM,,IARU R1 band plan
+simplex,145.375,145.375,145.375,,,FM,,IARU R1 band plan
+simplex,145.400,145.4,145.4,,,FM,,IARU R1 band plan
+simplex,145.425,145.425,145.425,,,FM,,IARU R1 band plan
+simplex,145.450,145.45,145.45,,,FM,,IARU R1 band plan
+simplex,145.475,145.475,145.475,,,FM,,IARU R1 band plan
+simplex,145.500 C,145.5,145.5,,,FM,calling,IARU R1 band plan
+simplex,145.525,145.525,145.525,,,FM,,IARU R1 band plan
+simplex,145.550,145.55,145.55,,,FM,,IARU R1 band plan
+simplex,145.575,145.575,145.575,,,FM,,IARU R1 band plan
+simplex,433.400,433.4,433.4,,,FM,,IARU R1 band plan
+simplex,433.425,433.425,433.425,,,FM,,IARU R1 band plan
+simplex,433.450,433.45,433.45,,,FM,,IARU R1 band plan
+simplex,433.475,433.475,433.475,,,FM,,IARU R1 band plan
+simplex,433.500 C,433.5,433.5,,,FM,calling,IARU R1 band plan
+simplex,433.525,433.525,433.525,,,FM,,IARU R1 band plan
+simplex,433.550,433.55,433.55,,,FM,,IARU R1 band plan
+simplex,433.575,433.575,433.575,,,FM,,IARU R1 band plan
+pmr446,PMR 1,446.00625,446.00625,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 2,446.01875,446.01875,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 3,446.03125,446.03125,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 4,446.04375,446.04375,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 5,446.05625,446.05625,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 6,446.06875,446.06875,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 7,446.08125,446.08125,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 8,446.09375,446.09375,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 9,446.10625,446.10625,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 10,446.11875,446.11875,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 11,446.13125,446.13125,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 12,446.14375,446.14375,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 13,446.15625,446.15625,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 14,446.16875,446.16875,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 15,446.18125,446.18125,,,NFM,,PMR446 (licence-exempt)
+pmr446,PMR 16,446.19375,446.19375,,,NFM,,PMR446 (licence-exempt)
+aprs,APRS,144.8,144.8,,,FM,APRS 1200 Bd packet (EU); listen / Fusion APRS RX app,IARU R1 band plan

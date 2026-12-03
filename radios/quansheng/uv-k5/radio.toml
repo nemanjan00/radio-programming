@@ -1,0 +1,12 @@
+# Quansheng UV-K5 (K1/K5 V3 board) running F4HWN Fusion
+brand = "Quansheng"
+model = "UV-K5"
+firmware = "F4HWN Fusion v7.0.0"
+firmware_url = "https://github.com/armel/uv-k1-k5v3-firmware-custom/releases/tag/v7.0.0"
+port = "auto"                  # auto: USB-C (/dev/ttyACM*) or CH340 cable (/dev/ttyUSB*)
+baud = 38400
+max_channels = 1024
+name_length = 10
+scan_lists = 24
+bands_mhz = [[18, 1300]]
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]

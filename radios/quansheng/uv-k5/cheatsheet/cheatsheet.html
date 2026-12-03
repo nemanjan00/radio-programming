@@ -1,0 +1,134 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fusion Cheatsheet</title>
+<style>
+  :root { --ink:#111; --mute:#555; --line:#bbb; --accent:#0b5cad; --band:#eef3fa; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:1123px; height:794px; background:#fff; color:var(--ink);
+    font-family:"Noto Sans","DejaVu Sans",sans-serif; font-size:11.5px; line-height:1.3; }
+  .page { padding:22px 26px; height:794px; display:flex; flex-direction:column; gap:12px; }
+  header { display:flex; justify-content:space-between; align-items:baseline; border-bottom:2.5px solid var(--ink); padding-bottom:6px; }
+  h1 { font-size:22px; letter-spacing:.3px; }
+  header .sub { color:var(--mute); font-size:12px; }
+  header .call { font-family:"Noto Sans Mono",monospace; font-weight:700; font-size:20px; color:var(--accent); }
+  .grid { display:grid; grid-template-columns: 1.25fr 1fr 1fr; gap:14px; flex:1; min-height:0; }
+  .col { display:flex; flex-direction:column; gap:12px; }
+  section h2 { font-size:12.5px; text-transform:uppercase; letter-spacing:.8px; color:var(--accent);
+    border-bottom:1.5px solid var(--accent); padding-bottom:2px; margin-bottom:5px; }
+  table { width:100%; border-collapse:collapse; }
+  th { text-align:left; font-size:10.5px; color:var(--mute); font-weight:600; padding:2px 4px; border-bottom:1px solid var(--line); }
+  td { padding:3px 4px; border-bottom:1px solid #e2e2e2; vertical-align:top; }
+  tr:nth-child(even) td { background:#f7f7f7; }
+  .k { font-family:"Noto Sans Mono",monospace; font-weight:700; white-space:nowrap; }
+  kbd { font-family:"Noto Sans Mono",monospace; font-weight:700; font-size:10.5px; border:1.2px solid var(--ink);
+    border-radius:3px; padding:0 4px; background:#fff; white-space:nowrap; }
+  .keytab td:first-child { width:30px; text-align:center; font-size:14px; }
+  .keytab td:nth-child(2), .keytab td:nth-child(3) { width:50%; }
+  .note { color:var(--mute); font-size:10.5px; margin-top:4px; }
+  .hl td { background:var(--band) !important; font-weight:600; }
+  footer { color:var(--mute); font-size:9.5px; border-top:1px solid var(--line); padding-top:4px; display:flex; justify-content:space-between; }
+</style></head>
+<body><div class="page">
+<header>
+  <div><h1>UV-K5 · F4HWN Fusion v7.0.0 — Shortcuts</h1>
+  <div class="sub">Main screen unless noted. <kbd>F</kbd>+key = press F, release, then press the key. "Hold" = long press without F.</div></div>
+  <div class="call">YT7OP</div>
+</header>
+
+<div class="grid">
+<div class="col">
+  <section>
+    <h2>Number keys</h2>
+    <table class="keytab">
+      <tr><th>Key</th><th><kbd>F</kbd> + key</th><th>Hold key</th></tr>
+      <tr><td class="k">0</td><td>FM broadcast radio</td><td>FM broadcast radio</td></tr>
+      <tr><td class="k">1</td><td>VFO: next band · MR: copy channel to VFO</td><td>same as F+1</td></tr>
+      <tr><td class="k">2</td><td>Switch VFO A / B</td><td>Switch VFO A / B</td></tr>
+      <tr><td class="k">3</td><td>VFO ↔ channel (MR) mode</td><td>VFO ↔ channel (MR) mode</td></tr>
+      <tr><td class="k">4</td><td>Frequency scanner (read radio)</td><td>Frequency scanner</td></tr>
+      <tr class="hl"><td class="k">5</td><td>Spectrum scope</td><td>Cycle channel's scan list</td></tr>
+      <tr><td class="k">6</td><td>TX power level</td><td>TX power level</td></tr>
+      <tr><td class="k">7</td><td>Apps menu</td><td>VOX on / off</td></tr>
+      <tr><td class="k">8</td><td>Backlight stay-on / off</td><td>Reverse (listen on input)</td></tr>
+      <tr><td class="k">9</td><td>Backlight back to auto</td><td>Jump to call channel</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2>Other keys</h2>
+    <table>
+      <tr><td class="k"><kbd>F</kbd>+<kbd>▲</kbd>/<kbd>▼</kbd></td><td>Squelch up / down</td></tr>
+      <tr><td class="k"><kbd>F</kbd>+<kbd>SIDE 1</kbd>/<kbd>2</kbd></td><td>Tuning step up / down</td></tr>
+      <tr><td class="k"><kbd>F</kbd>+hold <kbd>SIDE</kbd></td><td>Action picker for that side key</td></tr>
+      <tr><td class="k"><kbd>F</kbd>+<kbd>*</kbd></td><td>CTCSS / DCS tone scan</td></tr>
+      <tr><td class="k"><kbd>*</kbd></td><td>Enter DTMF string</td></tr>
+      <tr class="hl"><td class="k">Hold <kbd>*</kbd></td><td>Start / stop scan</td></tr>
+      <tr><td class="k"><kbd>MENU</kbd></td><td>Menu (ChDisp = name/freq display)</td></tr>
+      <tr><td class="k">Hold <kbd>EXIT</kbd></td><td>Undo frequency entry (restore VFO)</td></tr>
+      <tr><td class="k"><kbd>SIDE 1</kbd></td><td>Monitor (open squelch)</td></tr>
+      <tr><td class="k"><kbd>SIDE 2</kbd></td><td>Scan</td></tr>
+    </table>
+    <div class="note">Side keys show current settings; change them in the menu or with F + hold SIDE.</div>
+  </section>
+</div>
+
+<div class="col">
+  <section>
+    <h2>While scanning</h2>
+    <table>
+      <tr><td class="k">2 digits</td><td>Pick scan list: <b>01</b> FAV · <b>02</b> VHF · <b>03</b> UHF · <b>04</b> SIMP · <b>05</b> PMR · <b>06</b> APRS · <b>00</b> all · <b>25</b> mix</td></tr>
+      <tr><td class="k"><kbd>F</kbd>+<kbd>▲</kbd>/<kbd>▼</kbd></td><td>Next / previous scan list</td></tr>
+      <tr><td class="k">Hold <kbd>MENU</kbd></td><td>Skip (exclude) this channel</td></tr>
+      <tr><td class="k"><kbd>EXIT</kbd></td><td>Stop scan</td></tr>
+      <tr><td class="k"><kbd>MENU</kbd></td><td>Stop scan</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2>Spectrum scope <span style="font-weight:400;color:var(--mute);text-transform:none">(F+5)</span></h2>
+    <table>
+      <tr><td class="k"><kbd>▲</kbd>/<kbd>▼</kbd></td><td>Move centre frequency</td></tr>
+      <tr><td class="k"><kbd>5</kbd></td><td>Type a frequency</td></tr>
+      <tr><td class="k"><kbd>1</kbd>/<kbd>7</kbd></td><td>Scan step + / −</td></tr>
+      <tr><td class="k"><kbd>2</kbd>/<kbd>8</kbd></td><td>Up/down step + / −</td></tr>
+      <tr><td class="k"><kbd>4</kbd></td><td>Number of steps (span)</td></tr>
+      <tr><td class="k"><kbd>3</kbd>/<kbd>9</kbd></td><td>Sensitivity / max dB + / −</td></tr>
+      <tr><td class="k"><kbd>*</kbd>/<kbd>F</kbd></td><td>RSSI trigger level + / −</td></tr>
+      <tr><td class="k"><kbd>0</kbd></td><td>Modulation (FM / AM / USB)</td></tr>
+      <tr><td class="k"><kbd>6</kbd></td><td>Listen bandwidth</td></tr>
+      <tr><td class="k"><kbd>PTT</kbd></td><td>Tune to strongest peak</td></tr>
+      <tr><td class="k"><kbd>SIDE 1</kbd></td><td>Blacklist this frequency</td></tr>
+      <tr><td class="k"><kbd>SIDE 2</kbd></td><td>Backlight</td></tr>
+      <tr><td class="k"><kbd>MENU</kbd></td><td>Manual / auto trigger</td></tr>
+      <tr><td class="k"><kbd>EXIT</kbd></td><td>Leave scope</td></tr>
+    </table>
+  </section>
+</div>
+
+<div class="col">
+  <section>
+    <h2>My channels</h2>
+    <table>
+      <tr><th>Ch</th><th>What</th><th>List</th></tr>
+      <tr class="hl"><td class="k">1</td><td>RU726 Banatsko Novo Selo<br>439.075 / −7.6</td><td class="k">FAV</td></tr>
+      <tr><td class="k">2–47</td><td>VHF repeaters R0–R7x<br>−0.6 MHz, mostly 123 Hz</td><td class="k">VHF</td></tr>
+      <tr><td class="k">48–64</td><td>UHF RU0–RU15<br>434.6xx / −1.6 MHz</td><td class="k">UHF</td></tr>
+      <tr><td class="k">65–88</td><td>UHF RU680–RU753<br>438–439 / −7.6 MHz</td><td class="k">UHF</td></tr>
+      <tr><td class="k">89–104</td><td>VHF simplex 145.200–145.575<br><b>145.500 = calling</b></td><td class="k">SIMP</td></tr>
+      <tr><td class="k">105–112</td><td>UHF simplex 433.400–433.575<br><b>433.500 = calling</b></td><td class="k">SIMP</td></tr>
+      <tr><td class="k">113–128</td><td>PMR446 1–16, narrow</td><td class="k">PMR</td></tr>
+      <tr><td class="k">129</td><td>APRS 144.800</td><td class="k">APRS</td></tr>
+    </table>
+    <div class="note">All channels: HIGH power, step 12.5 kHz. Repeaters send CTCSS on TX only, receive is open. Amateur = WIDE, PMR = NAR.</div>
+  </section>
+  <section>
+    <h2>Handy</h2>
+    <table>
+      <tr><td class="k"><kbd>F</kbd>+<kbd>3</kbd></td><td>Go to channels (MR)</td></tr>
+      <tr><td class="k">Digits</td><td>MR: type channel no. · VFO: type freq</td></tr>
+      <tr><td class="k"><kbd>F</kbd>+<kbd>6</kbd></td><td>Lower power (PMR max 0.5 W)</td></tr>
+      <tr><td class="k">Hold <kbd>8</kbd></td><td>Reverse: hear the input directly</td></tr>
+    </table>
+  </section>
+</div>
+</div>
+
+<footer><span>Key bindings from F4HWN Fusion v7.0.0 source (App/app/main.c, spectrum.c)</span><span>2026-12-02</span></footer>
+</div></body></html>

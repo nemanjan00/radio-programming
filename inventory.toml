@@ -1,0 +1,24 @@
+# Radios I own. `path` is the folder under radios/.
+
+[[radio]]
+brand = "Quansheng"
+model = "UV-K5"
+firmware = "F4HWN Fusion v7.0.0"
+path = "radios/quansheng/uv-k5"
+programming = "USB-C direct (/dev/ttyACM0) or CH340 cable (/dev/ttyUSB0); auto-detected"
+notes = "Earlier noted as K5 V1 (DP32G030); Fusion v7 runs on it. Calibration backed up."
+
+[[radio]]
+brand = "Icom"
+model = "ID-52A Plus"
+serial = "42001905"
+path = "radios/icom/id-52a-plus"
+programming = "SD card CSV import/export (Memory CH, Repeater List); USB-C CI-V 0xB4 on /dev/ttyACM*"
+
+[[radio]]
+brand = "Baofeng"
+model = "UV-16"
+firmware = "HN5RV01"
+path = "radios/baofeng/uv-16"
+programming = "CH340 K1 cable (/dev/ttyUSB0), CHIRP Baofeng BF-F8HP driver (CHIRP #9833)"
+notes = "128 channels, 7-char names; USB-C only charges"

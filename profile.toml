@@ -1,0 +1,39 @@
+# Operator profile: preferences that apply to every radio.
+# Radio drivers read this; per-radio overrides live in radios/<brand>/<model>/radio.toml.
+
+[operator]
+callsign = "YT7OP"
+country = "RS"
+
+[preferences]
+# I set TX power on the radio itself: program every channel at the radio's max.
+tx_power = "max"
+# Show this on power-on where the radio supports a boot message.
+boot_message = "YT7OP"
+# Channel display: show names where the radio supports it.
+show_names = true
+
+[favourites]
+# First channel(s) on every radio, in this order.
+channels = ["RU726 BNS"]   # RU726 Banatsko Novo Selo, 439.075 / -7.6
+
+# Channel groups in programming order. `label` is a short scan-list/zone name
+# (4 chars fits the tightest radio so far).
+[[groups]]
+id = "favourites"
+label = "FAV"
+[[groups]]
+id = "vhf-repeaters"
+label = "VHF"
+[[groups]]
+id = "uhf-repeaters"
+label = "UHF"
+[[groups]]
+id = "simplex"
+label = "SIMP"
+[[groups]]
+id = "pmr446"
+label = "PMR"
+[[groups]]
+id = "aprs"
+label = "APRS"
