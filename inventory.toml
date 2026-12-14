@@ -22,3 +22,10 @@ firmware = "HN5RV01"
 path = "radios/baofeng/uv-16"
 programming = "CH340 K1 cable (/dev/ttyUSB0), CHIRP Baofeng BF-F8HP driver (CHIRP #9833)"
 notes = "128 channels, 7-char names; USB-C only charges"
+
+[[radio]]
+brand = "Deepace"
+model = "KC908"
+path = "radios/deepace/kc908"
+programming = "SD card: apps/data/ham_memory/memories.csv, read by the ham_memory KCApp"
+notes = "SDR + signal source; FM voice RX/TX is done in software by the app"

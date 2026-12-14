@@ -1,0 +1,10 @@
+# Deepace KC908 handheld SDR / spectrum analyser, used through the KCApp "ham_memory" app
+brand = "Deepace"
+model = "KC908"
+app = "ham_memory"               # kcapp-sdk c/apps/ham_memory.c, installed as apps/ham_memory.kcapp
+data_dir = "apps/data/ham_memory" # the app's sandboxed storage on the SD card
+max_channels = 512
+max_zones = 16
+name_length = 15
+bands_mhz = [[1, 6000]]
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]
