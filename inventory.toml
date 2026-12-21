@@ -29,3 +29,11 @@ model = "KC908"
 path = "radios/deepace/kc908"
 programming = "SD card: apps/data/ham_memory/memories.csv, read by the ham_memory KCApp"
 notes = "SDR + signal source; FM voice RX/TX is done in software by the app"
+
+[[radio]]
+brand = "Radtel"
+model = "RT-950 Pro"
+firmware = "stock"
+path = "radios/radtel/rt-950-pro"
+programming = "Bluetooth LE (DC:04:5A:2D:C7:5F, bleak), clone protocol after FF31 unlock"
+notes = "10 zones x 99; driver writes channels 1-960 and zone names only"

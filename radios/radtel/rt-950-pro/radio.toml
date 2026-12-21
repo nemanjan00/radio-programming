@@ -1,0 +1,14 @@
+# Radtel RT-950 Pro, stock firmware, programmed over Bluetooth LE (rt950ble.py)
+brand = "Radtel"
+model = "RT-950 Pro"
+firmware = "stock"
+ble_addr = "DC:04:5A:2D:C7:5F"   # advertises as "walkie-talkie", service FFE0
+zones = 10                       # 10 zones x 99 channels; one zone per group
+zone_size = 99
+# Channels 961-990 (0x7800-) are never written: older firmware keeps
+# calibration-like data there (NeonPlug), so only zones 1-9 + 70 of zone 10 are usable.
+max_channels = 960
+name_length = 12
+zone_name_length = 12
+bands_mhz = [[136, 174], [400, 520]]
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]
