@@ -4,7 +4,7 @@ Radio-neutral channel lists. Every `*.csv` here is loaded, and drivers pick what
 
 | Column | Meaning |
 |---|---|
-| `group` | Group id from `profile.toml` [[groups]] (favourites, vhf-repeaters, uhf-repeaters, simplex, pmr446, aprs, airband, cb-am, cb-fm). Becomes a scan list or zone. |
+| `group` | Group id from `profile.toml` [[groups]] (favourites, vhf-repeaters, uhf-repeaters, ru-network, simplex, pmr446, aprs, airband, cb-am, cb-fm). Becomes a scan list or zone. |
 | `name` | Short name, max 10 chars (UV-K5). Radios with shorter limits shorten it in their driver (UV-16: 7). |
 | `rx_mhz` | Frequency the radio listens on (repeater output). |
 | `tx_mhz` | Frequency the radio transmits on (repeater input). Same as rx for simplex. |

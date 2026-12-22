@@ -34,6 +34,9 @@ label = "VHF"
 id = "uhf-repeaters"
 label = "UHF"
 [[groups]]
+id = "ru-network"
+label = "RUM"   # RU Mreza repetitora: UHF repeaters linked together
+[[groups]]
 id = "simplex"
 label = "SIMP"
 [[groups]]

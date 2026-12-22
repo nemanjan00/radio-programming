@@ -39,7 +39,8 @@ ones (an `rx_only` group, or a channel that transmits outside `bands_mhz`) must 
 |---|---|---|---|---|---|---|
 | `favourites` | FAV | 7 | serbia.csv | RU726 BNS, R1 Avala, RU690 Avala, SU22, PMR 6, PMR 10, CB Call (27.555 USB) | CB Call | all (CB Call: RT-950 Ferrite only, USB) |
 | `vhf-repeaters` | VHF | 46 | serbia.csv | 2 m FM repeaters (yu1srs) | | all |
-| `uhf-repeaters` | UHF | 41 | serbia.csv | 70 cm FM repeaters (yu1srs) | | all |
+| `uhf-repeaters` | UHF | 29 | serbia.csv | 70 cm FM repeaters (yu1srs), except RU Mreža | | all |
+| `ru-network` | RUM | 12 | serbia.csv | RU Mreža repetitora: linked UHF repeaters (Avala, Kopaonik, Rudnik, Fruška gora, ...; yu1srs map category) | | all |
 | `simplex` | SIMP | 24 | serbia.csv | 2 m + 70 cm FM simplex, 25 kHz | | all |
 | `pmr446` | PMR | 16 | serbia.csv | PMR446 1-16, NFM | | all |
 | `aprs` | APRS | 1 | serbia.csv | 144.800 | | all but UV-16 |

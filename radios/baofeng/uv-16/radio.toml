@@ -10,4 +10,4 @@ name_length = 7
 bands_mhz = [[136, 174], [400, 520]]
 # No APRS: the radio cannot decode it, and the full plan is 129 channels.
 modes = ["FM", "NFM"]
-groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446"]
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "ru-network", "simplex", "pmr446"]
