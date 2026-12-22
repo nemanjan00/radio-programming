@@ -1,0 +1,10 @@
+# Yaesu VX-8DR (ID block "AH29D"), programmed through CHIRP's VX-8DR driver over the clone cable
+brand = "Yaesu"
+model = "VX-8DR"
+chirp_model = "Yaesu_VX-8DR"
+port = "/dev/ttyACM0"             # CH343 USB serial on the DATA jack, 38400 baud
+max_channels = 900                # memories 1-900
+name_length = 16
+banks = 24                        # one bank per group, named with the group label
+bands_mhz = [[50, 54], [144, 146], [430, 440], [446, 446.2]]
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]

@@ -37,3 +37,10 @@ firmware = "stock"
 path = "radios/radtel/rt-950-pro"
 programming = "Bluetooth LE (DC:04:5A:2D:C7:5F, bleak), clone protocol after FF31 unlock"
 notes = "10 zones x 99; driver writes channels 1-960 and zone names only"
+
+[[radio]]
+brand = "Yaesu"
+model = "VX-8DR"
+path = "radios/yaesu/vx-8"
+programming = "Clone cable on DATA jack (CH343, /dev/ttyACM0, 38400), CHIRP VX-8DR driver"
+notes = "900 memories, 24 banks, 16-char names, APRS TNC"
