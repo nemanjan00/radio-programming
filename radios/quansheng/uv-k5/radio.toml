@@ -9,4 +9,5 @@ max_channels = 1024
 name_length = 10
 scan_lists = 24
 bands_mhz = [[18, 1300]]
+modes = ["FM", "NFM"]
 groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]

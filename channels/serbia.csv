@@ -5,6 +5,7 @@ favourites,RU690 Aval,438.625,431.025,123,,FM,also in uhf-repeaters,sigint-srbij
 favourites,SU22,433.55,433.55,,,FM,UHF simplex SU22; also in simplex,IARU R1 band plan
 favourites,PMR 6,446.06875,446.06875,,,NFM,also in pmr446,PMR446 (licence-exempt)
 favourites,PMR 10,446.11875,446.11875,,,NFM,also in pmr446,PMR446 (licence-exempt)
+favourites,CB Call,27.555,27.555,,,USB,CB SSB calling frequency (freeband); RX only,RT-950 Pro channel 130 (set on the radio)
 vhf-repeaters,R0 DJovan,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)
 vhf-repeaters,R0 Dimitro,145.6,145,151.4,,FM,,sigint-srbija MCP (yu1srs)
 vhf-repeaters,R0 Kursum,145.6,145,123,,FM,,sigint-srbija MCP (yu1srs)

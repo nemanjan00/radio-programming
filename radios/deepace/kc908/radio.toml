@@ -7,4 +7,5 @@ max_channels = 512
 max_zones = 16
 name_length = 15
 bands_mhz = [[1, 6000]]
+modes = ["FM", "NFM"]
 groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]

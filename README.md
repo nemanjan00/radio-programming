@@ -29,6 +29,26 @@ radios/<brand>/<model>/   one folder per radio model
 
 `inventory.toml` has serials, firmware and ports; each folder's README has the details.
 
+## Channel groups
+
+Defined in `profile.toml` (`[[groups]]`, programming order), channels in `channels/*.csv`. A radio gets the groups
+listed in its `radio.toml` `groups`, limited to its `modes` and bands: TX channels must fit `bands_mhz`, receive-only
+ones (an `rx_only` group, or a channel that transmits outside `bands_mhz`) must fit `rx_bands_mhz`.
+
+| Group | Label | Ch | File | What | RX only | Radios |
+|---|---|---|---|---|---|---|
+| `favourites` | FAV | 7 | serbia.csv | RU726 BNS, R1 Avala, RU690 Avala, SU22, PMR 6, PMR 10, CB Call (27.555 USB) | CB Call | all (CB Call: RT-950 Ferrite only, USB) |
+| `vhf-repeaters` | VHF | 46 | serbia.csv | 2 m FM repeaters (yu1srs) | | all |
+| `uhf-repeaters` | UHF | 41 | serbia.csv | 70 cm FM repeaters (yu1srs) | | all |
+| `simplex` | SIMP | 24 | serbia.csv | 2 m + 70 cm FM simplex, 25 kHz | | all |
+| `pmr446` | PMR | 16 | serbia.csv | PMR446 1-16, NFM | | all |
+| `aprs` | APRS | 1 | serbia.csv | 144.800 | | all but UV-16 |
+| `airband` | AIR | 47 | serbia-air.csv | Serbian ATC, AM | yes | ID-52, VX-8, RT-950 Ferrite |
+| `cb-am` | CBAM | 40 | cb.csv | CB 27 MHz, CEPT 1-40, AM | yes | ID-52, VX-8, RT-950 Ferrite |
+| `cb-fm` | CBFM | 40 | cb.csv | CB 27 MHz, CEPT 1-40, NFM | yes | ID-52, VX-8, RT-950 Ferrite |
+
+Short on memory: `dedupe_favourites = true` in `radio.toml` drops the copies of favourites from their own groups (UV-16).
+
 ## Workflow
 
 1. Edit preferences in `profile.toml`, or channels in `channels/*.csv`.

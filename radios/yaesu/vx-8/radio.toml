@@ -8,4 +8,5 @@ name_length = 16
 banks = 24                        # one bank per group, named with the group label
 bands_mhz = [[50, 54], [144, 146], [430, 440], [446, 446.2]]
 rx_bands_mhz = [[0.5, 999]]       # general coverage RX (air band, CB)
+modes = ["FM", "NFM", "AM"]
 groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs", "airband", "cb-am", "cb-fm"]
