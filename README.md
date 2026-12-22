@@ -25,7 +25,7 @@ radios/<brand>/<model>/   one folder per radio model
 | Baofeng UV-16 (HN5RV01) | [radios/baofeng/uv-16](radios/baofeng/uv-16) | CH340 K1 cable, CHIRP BF-F8HP driver | 128 | 7 | no APRS |
 | Deepace KC908 | [radios/deepace/kc908](radios/deepace/kc908) | SD card `ham_memory/memories.csv` | 512 | 15 | all |
 | Radtel RT-950 Pro (Ferrite 0.9.17) | [radios/radtel/rt-950-pro](radios/radtel/rt-950-pro) | Ferrite link over cable or Bluetooth (`program_ferrite.py`), one zone per group | 4000 | 16 | all |
-| Yaesu VX-8DR | [radios/yaesu/vx-8](radios/yaesu/vx-8) | Clone cable on DATA jack, CHIRP VX-8DR driver, one bank per group | 900 | 16 | all |
+| Yaesu VX-8DR | [radios/yaesu/vx-8](radios/yaesu/vx-8) | Clone cable on DATA jack, CHIRP VX-8DR driver, one bank per group | 900 | 16 | all + air band |
 
 `inventory.toml` has serials, firmware and ports; each folder's README has the details.
 

@@ -25,7 +25,7 @@ python3 backup.py                    # read back to verify
 
 `program.py` builds on a real backup, so APRS, DTMF and menu settings not managed here stay as they are.
 It erases all 900 memories, writes the plan from memory 1, puts each group into its own bank
-(banks 1-6 renamed FAV/VHF/UHF/SIMP/PMR/APRS) and sets the APRS callsign, the opening message and beep off.
+(banks 1-7 renamed FAV/VHF/UHF/SIMP/PMR/APRS/AIR; air band is AM, outside the TX bands so receive only) and sets the APRS callsign, the opening message and beep off.
 
 ## Gotchas
 

@@ -7,4 +7,5 @@ max_channels = 900                # memories 1-900
 name_length = 16
 banks = 24                        # one bank per group, named with the group label
 bands_mhz = [[50, 54], [144, 146], [430, 440], [446, 446.2]]
-groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]
+rx_bands_mhz = [[108, 999]]       # receive, AM air band included
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs", "airband"]
