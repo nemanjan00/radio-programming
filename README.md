@@ -21,7 +21,7 @@ radios/<brand>/<model>/   one folder per radio model
 | Radio | Folder | Programming | Channels | Name | Groups |
 |---|---|---|---|---|---|
 | Quansheng UV-K5 (F4HWN Fusion v7) | [radios/quansheng/uv-k5](radios/quansheng/uv-k5) | USB-C or CH340 cable, own serial protocol (`k5io.py`) | 1024 | 10 | all |
-| Icom ID-52A Plus | [radios/icom/id-52a-plus](radios/icom/id-52a-plus) | SD card CSV import (CI-V can't write memories); no `program.py` yet | 1000 | 16 | no PMR446 |
+| Icom ID-52A Plus | [radios/icom/id-52a-plus](radios/icom/id-52a-plus) | SD card Memory CH CSV import (`program.py`; CI-V can't write memories) | 1000 | 16 | all + air band |
 | Baofeng UV-16 (HN5RV01) | [radios/baofeng/uv-16](radios/baofeng/uv-16) | CH340 K1 cable, CHIRP BF-F8HP driver | 128 | 7 | no APRS |
 | Deepace KC908 | [radios/deepace/kc908](radios/deepace/kc908) | SD card `ham_memory/memories.csv` | 512 | 15 | all |
 | Radtel RT-950 Pro (Ferrite 0.9.17) | [radios/radtel/rt-950-pro](radios/radtel/rt-950-pro) | Ferrite link over cable or Bluetooth (`program_ferrite.py`), one zone per group | 4000 | 16 | all |
@@ -43,4 +43,4 @@ radios/<brand>/<model>/   one folder per radio model
 
 ## Data sources
 
-Repeaters come from the sigint-srbija MCP (yu1srs repeater lists). Ask Claude to refresh `channels/serbia.csv` from it when repeaters change. Simplex follows the IARU Region 1 band plan; PMR446 is licence-exempt.
+Repeaters come from the sigint-srbija MCP (yu1srs repeater lists). Ask Claude to refresh `channels/serbia.csv` from it when repeaters change. Simplex follows the IARU Region 1 band plan; PMR446 is licence-exempt. Air band (`channels/serbia-air.csv`) is receive-only AM, from the Serbian AIP; radios get it when they list `airband` in `groups` and its frequencies fit `rx_bands_mhz`.

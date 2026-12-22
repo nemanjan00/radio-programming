@@ -40,3 +40,6 @@ label = "PMR"
 [[groups]]
 id = "aprs"
 label = "APRS"
+[[groups]]
+id = "airband"
+label = "AIR"

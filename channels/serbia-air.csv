@@ -1,0 +1,48 @@
+group,name,rx_mhz,tx_mhz,tone_tx,tone_rx,mode,notes,source
+airband,EMERG,121.5,121.5,,,AM,"guard; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG TWR,118.1,118.1,,,AM,"Beograd Tower LYBE; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG TWR AL,118.75,118.75,,,AM,"TWR alternate; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG GND,118.3,118.3,,,AM,"Beograd Ground; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG DEL,121.975,121.975,,,AM,"Beograd Delivery; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG ATIS,125.025,125.025,,,AM,"Beograd Information; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG APP,119.1,119.1,,,AM,"Beograd Approach; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG RAD 1,133.1,133.1,,,AM,"Beograd Radar; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG RAD 2,124.425,124.425,,,AM,"Beograd Radar; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BEG APP AL,123.975,123.975,,,AM,"APP alternate; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,VOLMET,126.4,126.4,,,AM,"Beograd VOLMET; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BTNY TWR,118.2,118.2,,,AM,"Batajnica Tower LYBT; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BTNY APP,126.05,126.05,,,AM,"Batajnica Approach; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,BTNY AP AL,119.575,119.575,,,AM,"Batajnica APP alternate; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,VRS TWR,128.075,128.075,,,AM,"Vrsac Tower LYVR; also Vrsac Radio; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,VRS APP,127.05,127.05,,,AM,"Vrsac Approach; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,VRS APP AL,122.175,122.175,,,AM,"Vrsac APP alternate; 8.33 kHz channel 122.180; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,VRS RADIO,123.5,123.5,,,AM,"Vrsac Radio (ATZ/RMZ active); RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC122.215,122.216667,122.216667,,,AM,"Beograd Control; 8.33 kHz channel 122.215; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC123.775,123.775,123.775,,,AM,"Beograd Control; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC125.925,125.925,125.925,,,AM,"Beograd Control; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC128.475,128.475,128.475,,,AM,"Beograd Control; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC128.865,128.866667,128.866667,,,AM,"Beograd Control; 8.33 kHz channel 128.865; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC129.025,129.025,129.025,,,AM,"Beograd Control; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC129.230,129.225,129.225,,,AM,"Beograd Control; 8.33 kHz channel 129.230; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC132.810,132.808333,132.808333,,,AM,"Beograd Control; 8.33 kHz channel 132.810; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC134.025,134.025,134.025,,,AM,"Beograd Control; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC134.535,134.533333,134.533333,,,AM,"Beograd Control; 8.33 kHz channel 134.535; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC134.650,134.65,134.65,,,AM,"Beograd Control; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC135.355,135.35,135.35,,,AM,"Beograd Control; 8.33 kHz channel 135.355; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC132.035,132.033333,132.033333,,,AM,"Beograd Control alternate; 8.33 kHz channel 132.035; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC132.575,132.575,132.575,,,AM,"Beograd Control alternate; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC133.450,133.45,133.45,,,AM,"Beograd Control alternate; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,ACC136.550,136.55,136.55,,,AM,"Beograd Control alternate; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,NIS TWR,118.95,118.95,,,AM,"Nis Tower LYNI; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,NIS APP,119.525,119.525,,,AM,"Nis Approach; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,NIS ALTN,136.075,136.075,,,AM,"Nis TWR/APP alternate; 8.33 kHz channel 136.080; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,KVO TWR,127.225,127.225,,,AM,"Kraljevo Tower LYKV; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,KVO APP,124.925,124.925,,,AM,"Kraljevo Approach; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,KVO ALTN,119.625,119.625,,,AM,"Kraljevo TWR/APP alternate; 8.33 kHz channel 119.630; RX only",SMATSA eAIP AIRAC 26 NOV 2026 (RATEL reg203 via sigint-srbija MCP)
+airband,PONIKVE,126.825,126.825,,,AM,"Uzice/Ponikve INFO LYUZ; RX only",SMATSA VFR AIP 26 NOV 2026
+airband,L JARAK,119.825,119.825,,,AM,"Lisicji Jarak Radio LYBJ; RX only",SMATSA VFR AIP 26 NOV 2026
+airband,ECKA,130.4,130.4,,,AM,"Zrenjanin/Ecka Radio LYZR; RX only",SMATSA VFR AIP 26 NOV 2026
+airband,VOJKA,127.3,127.3,,,AM,"Nova Pazova/Vojka Radio LYVJ; RX only",SMATSA VFR AIP 26 NOV 2026
+airband,KRAGUJEVAC,123.25,123.25,,,AM,"Kragujevac Radio LYKG; RX only",SMATSA VFR AIP 26 NOV 2026
+airband,GA 123.500,123.5,123.5,,,AM,"Pancevo, Cenej, Subotica, Divci, Trstenik, Brege, Cacak and other GA fields; RX only",SMATSA VFR AIP 26 NOV 2026
+airband,GA 122.500,122.5,122.5,,,AM,"Subotica, Smederevska Palanka secondary; RX only",SMATSA VFR AIP 26 NOV 2026
