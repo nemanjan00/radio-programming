@@ -5,6 +5,7 @@ firmware = "HN5RV01"
 chirp_model = "Baofeng_BF-F8HP"   # https://chirpmyradio.com/issues/9833: UV-16 has no own driver
 port = "/dev/ttyUSB0"             # CH340 K1 cable (2-pin Kenwood plug); USB-C only charges
 max_channels = 128                # memories 0-127
+dedupe_favourites = true          # full: favourites are not repeated in their own groups
 name_length = 7
 bands_mhz = [[136, 174], [400, 520]]
 # No APRS: the radio cannot decode it, and the full plan is 129 channels.

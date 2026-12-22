@@ -73,7 +73,9 @@ Installed with Ferrite's own tools (`~/rt950/ferrite` = FerriteFW/ferrite v0.9.1
    Kept in `~/rt950/backup/` on the lab PC. Everything at 115200: the Glasgow can't change rate mid-session.
 3. `flash.py $PORT rel/ferrite-0.9.17.ffw --backup backup/flash.bin`: the MCU image, then its SPI parts over
    Ferrite's link.
-4. `program_ferrite.py $PORT`: the channel plan as Ferrite link records (one zone per group).
+4. `program_ferrite.py $PORT`: the channel plan as Ferrite link records (one zone per group). It reads the
+   `[ferrite]` table in `radio.toml` over the stock limits: 4000 channels, 16-char names, plus the receive-only
+   air band zone (AM; Ferrite refuses TX outside the TX bands).
 
 Way back to stock: Radtel's `.BTF` (V0.29 and V0.30 in `~/rt950/stock`, from radtels.com's download page)
 with `flash.py $PORT stock.BTF --backup backup/flash.bin` (puts the marker and icons back), and the backup

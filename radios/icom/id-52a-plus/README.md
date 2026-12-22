@@ -16,11 +16,11 @@ The radio imports/exports Memory CH and Repeater List CSVs on its microSD card
 
 The format matches the radio's own export: `;`-separated, decimal commas (`439,075000`), CRLF,
 20 columns. One memory group per plan group (group name = profile label), so the groups
-work as scan groups. `NFM` becomes `FM-N`. Air band channels are `AM`, simplex (the radio
+work as scan groups. `NFM` becomes `FM-N`. Air band and CB channels are simplex (the radio
 cannot transmit there). The CSV has no power column, so set power on the radio, and use
 Low on PMR446 (0.5 W ERP limit).
 
-Gets every group: favourites, VHF/UHF repeaters, simplex, PMR446, APRS, air band.
+Gets every group: favourites, VHF/UHF repeaters, simplex, PMR446, APRS, air band, CB AM and CB FM (receive only).
 
 ## SD card layout (seen on the card)
 `ID-52/Setting/SetYYYYMMDD_NN.icf` full backups, `ID-52/Csv/MemoryCh/` Memory CH CSVs,

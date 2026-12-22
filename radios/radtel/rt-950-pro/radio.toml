@@ -12,3 +12,11 @@ name_length = 12
 zone_name_length = 12
 bands_mhz = [[136, 174], [400, 520]]
 groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs"]
+
+# Ferrite (program_ferrite.py) overrides: it has AM and refuses TX outside the TX bands,
+# so it also gets the receive-only air band. Stock program.py has no AM and keeps the list above.
+[ferrite]
+max_channels = 4000
+name_length = 16
+rx_bands_mhz = [[108, 174]]   # AM air band 108-136, plus 136.075/136.55 in the VHF range
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs", "airband"]

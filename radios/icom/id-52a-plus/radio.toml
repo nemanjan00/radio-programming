@@ -10,5 +10,5 @@ group_size = 100
 name_length = 16
 group_name_length = 16
 bands_mhz = [[144, 146], [430, 440], [446, 446.2]]
-rx_bands_mhz = [[118, 174], [380, 480]]   # AM air band RX
-groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs", "airband"]
+rx_bands_mhz = [[0.495, 999.99]]   # general coverage RX (air band, CB)
+groups = ["favourites", "vhf-repeaters", "uhf-repeaters", "simplex", "pmr446", "aprs", "airband", "cb-am", "cb-fm"]

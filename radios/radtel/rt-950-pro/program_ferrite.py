@@ -71,7 +71,10 @@ def main():
     a = ap.parse_args()
 
     cfg = tomllib.loads((HERE / "radio.toml").read_text())
+    cfg |= cfg.pop("ferrite", {})
     profile, chans = build_plan(cfg)
+    if len(chans) > cfg["max_channels"]:
+        sys.exit(f"{len(chans)} channels > {cfg['max_channels']}")
     zones, recs = build(profile, chans)
     names = [z[1][:16].rstrip(b"\0").decode() for z in zones]
     print(f"{len(recs)} channels in {len(zones)} zones: {', '.join(names)}")

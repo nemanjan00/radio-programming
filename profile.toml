@@ -18,10 +18,12 @@ voice_prompt = false
 
 [favourites]
 # First channel(s) on every radio, in this order.
-channels = ["RU726 BNS"]   # RU726 Banatsko Novo Selo, 439.075 / -7.6
+channels = ["RU726 BNS", "R1 Avala", "RU690 Aval", "SU22", "PMR 6", "PMR 10"]
+# RU726 Banatsko Novo Selo 439.075/-7.6; Avala R1 145.625 and RU690 438.625; SU22 433.550; PMR446 6 and 10.
+# Radios short on memory set dedupe_favourites in radio.toml: the copies in the other groups are then left out.
 
 # Channel groups in programming order. `label` is a short scan-list/zone name
-# (4 chars fits the tightest radio so far).
+# (4 chars fits the tightest radio so far). `rx_only` groups are never transmitted on.
 [[groups]]
 id = "favourites"
 label = "FAV"
@@ -43,3 +45,12 @@ label = "APRS"
 [[groups]]
 id = "airband"
 label = "AIR"
+rx_only = true
+[[groups]]
+id = "cb-am"
+label = "CBAM"
+rx_only = true
+[[groups]]
+id = "cb-fm"
+label = "CBFM"
+rx_only = true
