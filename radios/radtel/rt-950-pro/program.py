@@ -2,9 +2,10 @@
 """Program the shared plan (profile.toml + channels/*.csv) into a Radtel RT-950 Pro over Bluetooth LE.
 
 Each group goes into its own zone (99 channels each, zone name = group label).
-Writes only the channel blocks 0x0000-0x77FF (channels 1-960) and the zone-name
-block 0xC000 that differ, after a full backup; then reads them back to verify.
-Settings, VFOs, DTMF, APRS and channels 961-990 are never written.
+Also sets key beep and voice prompt (profile preferences) and the APRS callsign.
+Writes only the blocks that differ, after a full backup, then reads them back to verify:
+channels 0x0000-0x77FF (1-960), zone names 0xC000, function settings 0x9000, APRS.
+VFOs, DTMF, FM/AM/SSB and channels 961-990 are never written.
 
   python3 program.py --dry     # print the plan and which blocks would change (no radio)
   python3 program.py           # backup, write, verify
@@ -21,10 +22,13 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2] / "lib"))
 from plan import build_plan
-from rt950ble import BLOCK, offset, read_image, run
+from rt950ble import BLOCK, R, T, offset, read_image, run
 
 CHANNELS_END = 0x7800   # channels 1-960; 0x7800- is never written
 ZONE_NAMES = 0xC000
+FUNCTIONS = 0x9000
+KEY_BEEP, VOICE = 0x06, 0x07            # in the function settings: low nibble, high nibble kept
+APRS_CALL, APRS_SSID = 0x11, 0x17       # in the APRS block: 6 chars 0xFF padded; SSID low nibble
 POWER = {"max": 0, "mid": 1, "low": 2}   # byte 14 low nibble: High, Medium, Low
 
 
@@ -67,7 +71,11 @@ def layout(profile, chans, cfg):
     return [(name, cs) for name, cs, _ in zones]
 
 
-def build(image, zones, cfg, power):
+def nibble(old, value):
+    return (old & 0xF0) | value
+
+
+def build(image, zones, cfg, power, profile):
     new = bytearray(image)
     o = offset(0)
     new[o:o + CHANNELS_END] = b"\xff" * CHANNELS_END
@@ -79,12 +87,27 @@ def build(image, zones, cfg, power):
     for z in range(cfg["zones"]):
         name = zones[z][0] if z < len(zones) else ""
         new[zo + 16 * z:zo + 16 * z + 16] = text(name, cfg["zone_name_length"]).ljust(16, b"\xff")
+    prefs = profile["preferences"]
+    fo = offset(FUNCTIONS)
+    new[fo + KEY_BEEP] = nibble(new[fo + KEY_BEEP], int(prefs.get("key_beep", True)))
+    new[fo + VOICE] = nibble(new[fo + VOICE], 1 if prefs.get("voice_prompt", True) else 0)   # 1 English
+    ao = offset(0, T)
+    call, _, ssid = profile["operator"]["callsign"].upper().partition("-")
+    new[ao + APRS_CALL:ao + APRS_CALL + 6] = text(call, 6)
+    if ssid:
+        new[ao + APRS_SSID] = nibble(new[ao + APRS_SSID], int(ssid))
     return bytes(new)
 
 
+def block(img, space, a):
+    return img[offset(a, space):offset(a, space) + BLOCK]
+
+
 def changed(old, new):
-    addrs = list(range(0, CHANNELS_END, BLOCK)) + [ZONE_NAMES]
-    return [a for a in addrs if old[offset(a):offset(a) + BLOCK] != new[offset(a):offset(a) + BLOCK]]
+    """(space, address) of every writable block that differs; APRS last, as CHIRP and the CPS do."""
+    blocks = ([(R, a) for a in range(0, CHANNELS_END, BLOCK)]
+              + [(R, FUNCTIONS), (R, ZONE_NAMES), (T, 0)])
+    return [b for b in blocks if block(old, *b) != block(new, *b)]
 
 
 def show(zones, cfg):
@@ -108,10 +131,10 @@ async def main():
     show(zones, cfg)
 
     if args.dry:
-        backups = sorted(glob.glob(str(HERE / "backups" / "*.img")))
+        backups = sorted(glob.glob(str(HERE / "backups" / "*.img")), key=lambda f: Path(f).stat().st_mtime)
         if backups:
             image = Path(backups[-1]).read_bytes()
-            print(f"against {Path(backups[-1]).name}: {len(changed(image, build(image, zones, cfg, power)))} blocks would change")
+            print(f"against {Path(backups[-1]).name}: {len(changed(image, build(image, zones, cfg, power, profile)))} blocks would change")
         return
 
     print("reading radio (backup) ...", flush=True)
@@ -119,19 +142,19 @@ async def main():
     stamp = time.strftime("%Y-%m-%d-%H%M%S")
     (HERE / "backups").mkdir(exist_ok=True)
     (HERE / "backups" / f"rt950pro-before-write-{stamp}.img").write_bytes(image)
-    new = build(image, zones, cfg, power)
+    new = build(image, zones, cfg, power, profile)
     todo = changed(image, new)
-    print(f"writing {len(todo)} blocks: {' '.join(f'{a:04X}' for a in todo)}", flush=True)
+    names = lambda bs: " ".join(("APRS:" if s == T else "") + f"{a:04X}" for s, a in bs)
+    print(f"writing {len(todo)} blocks: {names(todo)}", flush=True)
     if not todo:
         return
 
-    block = lambda img, a: img[offset(a):offset(a) + BLOCK]
-    jobs = ([lambda link, a=a: link.write_block(a, block(new, a)) for a in todo]
-            + [lambda link, a=a: link.read_block(0x52, a) for a in todo])
+    jobs = ([lambda link, s=s, a=a: link.write_block(a, block(new, s, a), s) for s, a in todo]
+            + [lambda link, s=s, a=a: link.read_block(s, a) for s, a in todo])
     results = await run(cfg["ble_addr"], jobs)
-    bad = [f"{a:04X}" for a, got in zip(todo, results[len(todo):]) if got != block(new, a)]
+    bad = [b for b, got in zip(todo, results[len(todo):]) if got != block(new, *b)]
     if bad:
-        sys.exit(f"verify FAILED for blocks {' '.join(bad)}; before-write backup is in backups/")
+        sys.exit(f"verify FAILED for blocks {names(bad)}; before-write backup is in backups/")
     (HERE / "backups" / f"rt950pro-after-write-{stamp}.img").write_bytes(new)
     print(f"verified {len(todo)} blocks; {sum(len(cs) for _, cs in zones)} channels in {len(zones)} zones")
 

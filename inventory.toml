@@ -33,10 +33,10 @@ notes = "SDR + signal source; FM voice RX/TX is done in software by the app"
 [[radio]]
 brand = "Radtel"
 model = "RT-950 Pro"
-firmware = "stock"
+firmware = "Ferrite 0.9.17 (stock V0.29/V0.30 .BTF and full backup kept on the lab PC)"
 path = "radios/radtel/rt-950-pro"
-programming = "Bluetooth LE (DC:04:5A:2D:C7:5F, bleak), clone protocol after FF31 unlock"
-notes = "10 zones x 99; driver writes channels 1-960 and zone names only"
+programming = "Ferrite link (program_ferrite.py) over the UART4 cable (Glasgow on the lab PC) or Bluetooth LE (DC:04:5A:2D:C7:5F); stock tools (program.py) only if back on stock"
+notes = "Ferrite: 4000 channels, 16-char names, one zone per group"
 
 [[radio]]
 brand = "Yaesu"

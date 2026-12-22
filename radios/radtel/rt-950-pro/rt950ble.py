@@ -23,7 +23,8 @@ XOR_KEYS = (
     b" JCG", b"PN V", b"J PK", b"EK L", b"I LZ",
 )
 
-R, W, T = 0x52, 0x57, 0x54   # read main, write main, read APRS
+R, W, T, X = 0x52, 0x57, 0x54, 0x58   # read/write main, read/write APRS
+WRITE = {R: W, T: X}
 BLOCK = 0x80
 # (command, start, length, name), concatenated in this order (35456 bytes)
 SEGMENTS = (
@@ -38,11 +39,11 @@ SEGMENTS = (
 )
 
 
-def offset(addr):
-    """Image offset of a main-space address."""
+def offset(addr, space=R):
+    """Image offset of an address in the main (R) or APRS (T) space."""
     pos = 0
     for cmd, start, length, _ in SEGMENTS:
-        if cmd == R and start <= addr < start + length:
+        if cmd == space and start <= addr < start + length:
             return pos + addr - start
         pos += length
     raise ValueError(f"0x{addr:04X} is not in the image")
@@ -117,13 +118,16 @@ class Link:
             raise RuntimeError(f"bad echo {ans[:4].hex()} for {hdr.hex()}")
         return xor_block(ans[4:], self.key)
 
-    async def write_block(self, addr, data):
-        """Write one main-space block; the radio ACKs after storing it in flash."""
+    async def write_block(self, addr, data, space=R):
+        """Write one block; the radio ACKs after storing it in flash."""
         assert len(data) == BLOCK
-        await self.write(bytes((W, addr >> 8, addr & 0xFF, BLOCK)) + xor_block(data, self.key))
-        ack = await self.read(1, timeout=10.0)
+        await self.write(bytes((WRITE[space], addr >> 8, addr & 0xFF, BLOCK)) + xor_block(data, self.key))
+        # CHIRP's timings: 10 s for the main space; the APRS block up to 30 s, then a 0.6 s pause
+        ack = await self.read(1, timeout=30.0 if space == T else 10.0)
         if ack != b"\x06":
             raise RuntimeError(f"no ACK writing 0x{addr:04X} (got {ack.hex()})")
+        if space == T:
+            await asyncio.sleep(0.6)
 
     async def close(self):
         await self.write(b"E")

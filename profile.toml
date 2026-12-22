@@ -12,6 +12,9 @@ tx_power = "max"
 boot_message = "YT7OP"
 # Channel display: show names where the radio supports it.
 show_names = true
+# Key beep and voice prompts ("channel 1, channel 2...") off where the radio has them.
+key_beep = false
+voice_prompt = false
 
 [favourites]
 # First channel(s) on every radio, in this order.
