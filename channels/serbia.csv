@@ -90,8 +90,8 @@ ru-network,RU690 Aval,438.625,431.025,123,,FM,RU Mreza (linked),sigint-srbija MC
 ru-network,RU692 Kopa,438.65,431.05,123,,FM,RU Mreza (linked),sigint-srbija MCP (yu1srs)
 ru-network,RU696 Subo,438.7,431.1,123,,FM,RU Mreza (linked),sigint-srbija MCP (yu1srs)
 ru-network,RU696 Zlat,438.7,431.1,123,,FM,RU Mreza (linked),sigint-srbija MCP (yu1srs)
-ru-network,RU704 Cer,438.8,431.2,123,,FM,RU Mreza (linked),sigint-srbija MCP (yu1srs)
-ru-network,RU710 Valj,438.875,431.275,123,,FM,RU Mreza (linked),sigint-srbija MCP (yu1srs)
+ru-network,RU704 Cer,438.8,431.2,123,,FM,RU Mreza (linked) on the SRS map; not in the SRS table RUM list,sigint-srbija MCP (yu1srs)
+ru-network,RU710 Valj,438.875,431.275,123,,FM,RU Mreza (linked) on the SRS map; not in the SRS table RUM list,sigint-srbija MCP (yu1srs)
 ru-network,RU720 FruG,439,431.4,123,,FM,RU Mreza (linked),sigint-srbija MCP (yu1srs)
 simplex,145.200,145.2,145.2,,,FM,,IARU R1 band plan
 simplex,145.225,145.225,145.225,,,FM,,IARU R1 band plan
